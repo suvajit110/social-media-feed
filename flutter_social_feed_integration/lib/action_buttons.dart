@@ -6,7 +6,7 @@ class ActionButtons extends StatelessWidget {
   final VoidCallback onComment;
   final VoidCallback onShare;
 
-  const ActionButtons({
+  const ActionButton({
     Key? key,
     required this.onLike,
     required this.onComment,
