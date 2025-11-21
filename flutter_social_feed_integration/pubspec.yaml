@@ -1,0 +1,40 @@
+name: flutter_social_feed_integration
+description: A Flutter project for social video feed integration.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  video_player: ^2.7.0
+  visibility_detector: ^0.4.0
+  http: ^0.13.6
+  share_plus: ^10.0.2
+  font_awesome_flutter: ^10.7.0
+  presentation: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets\video\sample1.mp4
+    - assets\video\sample4.mp4
+    - assets\video\sample5.mp4
+    - assets\video\sample6.mp4
+    - assets\video\sample7.mp4
+    - assets\video\sample8.mp4
+    - assets\video\sample9.mp4
+    - assets\video\sample10.mp4
+    - assets\video\sample11.mp4
+    - assets\video\sample12.mp4
+    - assets\video\sample14.mp4
